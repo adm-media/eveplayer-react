@@ -3,9 +3,9 @@
 
 
 "@admmedia/eveplayer@^1.0.1":
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/@admmedia/eveplayer/-/eveplayer-1.2.0.tgz#5fe5f396bd0a91e5e22c9d2a4c4660c4f92dbbee"
-  integrity sha512-8HBwILJw+hdFu7fmSFQyfxgLz8p3Vbz9+6viV7/FyuIVW5Iu62CgTZyF1JZYQv6rVEQZc+KLl+Q1GiUbfuURiQ==
+  version "1.2.1"
+  resolved "https://registry.yarnpkg.com/@admmedia/eveplayer/-/eveplayer-1.2.1.tgz#479760909aa8a8f7c6404e352844b87a6f6435ff"
+  integrity sha512-Fnozjx32S3rvghGNfRxd40GQsLYhCPKn4hc7fN6/v80CCpByjdfp/2+TNcYkyrzW/uRIGek06Lgx6LbDClOyNQ==
 
 "@adobe/css-tools@^4.4.0":
   version "4.5.0"
@@ -923,10 +923,10 @@
     picocolors "1.1.1"
     pretty-format "^27.0.2"
 
-"@testing-library/jest-dom@^7.0.1":
-  version "7.0.1"
-  resolved "https://registry.yarnpkg.com/@testing-library/jest-dom/-/jest-dom-7.0.1.tgz#649a9a8b2039f28d29f9f7a46eba9a8b727f811e"
-  integrity sha512-oMDTC3oA+6CXSO2JZnvOI7CA6oVub6kij5ggk9ohwye5slmkwxYDXcPOVxgMw/RQlticjtO0C1RZkR97HgrWMw==
+"@testing-library/jest-dom@^8.0.0":
+  version "8.0.0"
+  resolved "https://registry.yarnpkg.com/@testing-library/jest-dom/-/jest-dom-8.0.0.tgz#370406930d79f4627812edccc376a03caf63afdb"
+  integrity sha512-Nu45KEeFgP/ydCMipnisMblq6YHViqEFi3fKN0a40s+zdKDDD7vEPCEavS0i7i4RxmclcEIL8q2o42pu+WgNgg==
   dependencies:
     "@adobe/css-tools" "^4.4.0"
     aria-query "^5.0.0"
@@ -2025,9 +2025,9 @@ min-indent@^1.0.0:
   integrity sha512-I9jwMn07Sy/IwOj3zVkVik2JTvgpaykDZEigL6Rx6N9LbMywwUSMtxET+7lVoDLLd3O3IXwJwvuuns8UB/HeAg==
 
 minimatch@^11.0.1, minimatch@^11.0.5:
-  version "11.0.9"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.9.tgz#00d0088671fa0d872ba1e2578f5abf3be0fe878e"
-  integrity sha512-KCFkfyjqerNlSstjlhIGNXIKZGA/6O4V4RlhZ+Dsr621SPPw0mzlypE9D9ZOoPiVefHID+j7/XuMMlqfD/F60Q==
+  version "11.0.10"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.10.tgz#082ab490cc2f93849ecd04eed8175060fdd7c5c8"
+  integrity sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==
   dependencies:
     "@isaacs/nonrecursive-glob-match" "^1.1.0"
     brace-expansion "^5.0.12"
